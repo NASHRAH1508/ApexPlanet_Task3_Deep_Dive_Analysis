@@ -61,7 +61,7 @@ The Streamlit dashboard provides:
 - 07_Submission
 
 ### Dashboard Link
-[Add your deployed Streamlit dashboard URL here]
+https://mxvbmdyisgvdkhlwe7kcti.streamlit.app/
 
 ### Internship
 ApexPlanet Software Pvt. Ltd. – Data Analytics Internship
